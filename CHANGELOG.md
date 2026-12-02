@@ -2,6 +2,27 @@
 
 Datewise log of changes to this docs repo (`docs/mintlify-docs/`). Most recent first. See `CLAUDE.md` for the required entry format. Entries before 2026-11-01 name this file `docs/CHANGELOG.md` and `CLAUDE.md` as `docs/CLAUDE.md`, their location at the time.
 
+## 2026-12-02 — ScreenKraft user guide, and ScreenKraft named on the related pages
+
+**Scope**: `ai-studio/screenkraft.mdx` (new), `images/ai-studio/screenkraft/` (7 images, new), `scripts/gcs-image-manifest.csv`, `docs.json`, `introduction.mdx`, `getting-started/what-content.mdx`, `ai-studio/overview.mdx`, `ai-studio/guidance-video-type.mdx`, `ai-studio/brand-kit.mdx`, `ai-studio/record-upload-best.mdx`, `ai-studio/prompt-a-video-best.mdx`, `account/plans-and-pricing.mdx`.
+
+**Why**: ScreenKraft (turn a narrated screen recording into a polished video with an AI agent) is live. The owner's exported page needed review against the service helpdoc `studio/dk_ai_studio/helpdocs/screenkraft-helpdoc.md` (the source for every UI string and limit on the page), its images localized, and the pages that list Studio's ways to create a video had to name it. See `studio/dk_ai_studio/changelog.md` 2026-12-01 entries "ScreenKraft plan limits for the release" and "ScreenKraft go-live configuration", and `web_seller/changelog.md` 2026-12-01 "ScreenKraft release limits, Auto-only length, the shared project limit named".
+
+**What changed**:
+- `ai-studio/screenkraft.mdx` — a Warning in "Before you record": recordings without a voiceover (silent, or only music or background sound) don't work, because the script is written from the narration (owner request).
+- `ai-studio/screenkraft.mdx` — a "Please be patient" Note at the top of "Generate and review the storyboard": the storyboard and the build each take a few minutes (owner request).
+- `ai-studio/screenkraft.mdx` — reviewed and extended from the owner's export. Corrections: "Screencraft" spelled ScreenKraft; a style picks its music only, not the voice (style step moved before music); language (English) and length (Auto) shown as fixed, not choices; private-detail hiding marked paid-only and off by default; the brand-kit note says the kit gives colours and font, and its call to action and website only when those fields are left blank (`dk_ai_studio` `app/core/screenkraft/platform/create.py`); screenshot 13 re-captioned as the finished video in the editor (it is not the storyboard) and screenshot 0 moved to the "Open ScreenKraft" step. Added from the helpdoc: plan limits table, recording requirements and recording tips, shared monthly project limit, styles table, video length (Auto, fit to the plan's limit, steps left out), hiding private details, storyboard review (More details, change requests, Keep), build progress and resume banner, Feedback on the finished video, export, messages table, FAQ.
+- `images/ai-studio/screenkraft/` + `scripts/gcs-image-manifest.csv` — the page's 7 GCS screenshots localized with `scripts/localize_gcs_images.py --apply`.
+- `docs.json` — `ai-studio/screenkraft` added to the AI Studio navigation (after `ai-studio/intro-scene`, the owner's placement).
+- `introduction.mdx` — ScreenKraft section in "Start With What You Already Have"; a create-list line; Brand Kit paragraph names ScreenKraft.
+- `getting-started/what-content.mdx` — Tip under "One Piece of Knowledge, Many Assets" pointing a raw narrated recording to ScreenKraft.
+- `ai-studio/overview.mdx` — ScreenKraft card in "Ways to create a video"; the intro line no longer says every option is polished in the editor; the Record & Upload tip mentions ScreenKraft.
+- `ai-studio/guidance-video-type.mdx` — ScreenKraft in the walkthrough, step-by-step and social-clip rows and in "When to use which option"; the "Editable or fast?" box, the landscape-only note (ScreenKraft also makes 9:16 and 1:1), and the can't-do bullets on changing format and hands-on editing include ScreenKraft; first-video tip points to it.
+- `ai-studio/brand-kit.mdx` — Brand Kits work with ScreenKraft; how the kit is applied there.
+- `ai-studio/record-upload-best.mdx` — Tip after "Polish isn't automatic" pointing to ScreenKraft.
+- `ai-studio/prompt-a-video-best.mdx` — the "You've reached your limit" row says ScreenKraft shares the limit.
+- `account/plans-and-pricing.mdx` — FAQ entry for the shared Prompt-A-Video & ScreenKraft projects limit, linking the ScreenKraft limits.
+
 ## 2026-11-22 — Remove stale pages not in the navigation
 
 **Scope**: 19 deleted pages (listed below), `index.mdx`, `.atlas-analysis.json` (deleted).
