@@ -4,6 +4,10 @@ sidebarTitle: "ScreenKraft"
 description: "Turn a raw screen recording into a polished, narrated video automatically with ScreenKraft's AI agent."
 ---
 
+<Frame>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/87V-mh0enng?si=lVLANMypuNWqe_rF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</Frame>
+
 ## Overview
 
 ScreenKraft uses an AI agent to turn a raw screen recording into a polished video. You record your screen while you talk through a task. ScreenKraft enhances your narration, records it in an AI voice, adds zooms and callouts on the clicks you make, and puts it all in the style you pick, with title and closing cards and music. You check a storyboard before anything is built, and on a paid plan you can ask for changes to the finished video.
@@ -34,7 +38,7 @@ Your recording must be:
 - in **English**, with you **speaking** while you record,
 - a **landscape** screen recording.
 
-ScreenKraft turns a file down before anything is uploaded if it is too long or too large for your plan, is not an MP4, or is a phone-shaped (portrait) recording. If it can't hear enough speech, or can't find steps to show, it stops after you start and tells you.
+ScreenKraft turns a file down before anything is uploaded if it is too long or too large for your plan, is not an MP4, is a phone-shaped (portrait) recording, or has no sound at all. If it can't hear enough speech, or can't find steps to show, it stops after you start and tells you.
 
 <Warning>
   **ScreenKraft doesn't work with recordings that have no voiceover.** It writes the video's script from what you say while you record, so a silent recording, or one with only music or background sound, can't be used. Talk through each step as you record it.
@@ -76,7 +80,7 @@ The ScreenKraft page holds all the options for your video.
     </Frame>
   </Step>
   <Step title="Describe the recording (optional)">
-    Say what the recording shows and who it is for (up to 2,000 characters). This gives the agent context for the script.
+    Say what the recording shows and who it is for (up to 1,000 characters). This gives the agent context for the script.
   </Step>
   <Step title="Pick a brand kit or colour palette">
     Pick one of your [brand kits](/ai-studio/brand-kit), a colour palette, or custom colours. Your default brand kit is picked for you.
@@ -246,13 +250,20 @@ On paid plans, use **Feedback** to change the content. You can ask for:
 
 - the wording of a line or a step title,
 - a click highlight, or just its zoom, spotlight, or callout,
+- a spotlight that frames the wrong thing: say what it should frame, such as "At 28s the spotlight should frame the Upload tile",
+- a highlight on a control that is not on screen any more, such as "the highlight on Portrait shows though the menu is gone",
 - hiding or showing something ScreenKraft found,
 - the music: quieter, louder, another track, or none,
 - the intro graphics or one step's graphics, such as "Redo the graphics in step 3".
 
+For a wording change, quote the words exactly as you hear them, and what you want instead, such as: In step 4 it says "pick a style" instead of "choose a style".
+
+If ScreenKraft cannot tell which part you mean, it says so, changes nothing, and uses no change request. Name the moment (for example "at 28 s") or the step number, and quote the words as they are said or shown.
+
+If part of a message cannot be used, the rest is still changed, and the reply ends with what was not changed and why, such as "Not changed: a highlight already removed." A change that costs extra asks for your OK first, and nothing changes until you confirm.
 
 <Tip>
-  Be specific: name the step, quote the text, or give a time. Send one change, check the result, then send the next.
+  Write the change in your own words and be specific: name the step, quote the text, or give a time. Send one change, check the result, then send the next.
 </Tip>
 
 
