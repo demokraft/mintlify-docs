@@ -2,6 +2,42 @@
 
 Datewise log of changes to this docs repo (`docs/mintlify-docs/`). Most recent first. See `CLAUDE.md` for the required entry format. Entries before 2026-11-01 name this file `docs/CHANGELOG.md` and `CLAUDE.md` as `docs/CLAUDE.md`, their location at the time.
 
+## 2026-12-03 — ScreenKraft: a recording with no sound is turned down when you choose it
+
+**Scope**: `ai-studio/screenkraft.mdx` ("Before you record").
+
+**Why**: the ScreenKraft page now checks the chosen file for an audio track and turns a recording with no sound at all down at once, before the upload (it used to be uploaded and refused after Generate). Release this with the web_seller change. See web_seller/changelog.md 2026-12-03 entry ("a recording with no audio track is refused when chosen").
+
+**What changed**:
+- `ai-studio/screenkraft.mdx` — the list of what ScreenKraft turns down before anything is uploaded adds "has no sound at all"; the sentence about speech it can't hear after you start stays (a silent or music-only track is still found after Generate).
+
+## 2026-12-03 — ScreenKraft: the description box takes up to 1,000 characters
+
+**Scope**: `ai-studio/screenkraft.mdx` ("Describe the recording (optional)" step).
+
+**Why**: the ScreenKraft page's description box is shorter and now stops at 1,000 characters (was 2,000), so the guide's limit changed. Release this with the web_seller change; until it is deployed the page still accepts 2,000. See web_seller/changelog.md 2026-12-03 entry.
+
+**What changed**:
+- `ai-studio/screenkraft.mdx` — the description step says "up to 1,000 characters" instead of "up to 2,000 characters". The guide already says a recording without a voiceover cannot be used (the "Before you record" warning), which is what the page's blue note now says up front.
+
+## 2026-12-02 — ScreenKraft Feedback: how to word a change, and what happens when it is not understood
+
+**Scope**: `ai-studio/screenkraft.mdx` ("Change the finished video").
+
+**Why**: on dev, wording changes sent with placeholder or approximate quotes were not placed, and the reply gave no next step. The studio's no-match reply now says how to be understood; the page says the same, released with the studio change to production. See studio/dk_ai_studio/changelog.md 2026-12-02 entry ("Dev check follow-up 3").
+
+**What changed**:
+- `ai-studio/screenkraft.mdx` — a line on quoting the exact words for a wording change, with an example, and a line on what happens when ScreenKraft cannot tell which part is meant (nothing changes, no change request is used; name the moment or step and quote the words), and a line on partly used messages (the reply ends "Not changed: ..." with why) and on the OK a change that costs extra asks for first. Mirrors `studio/dk_ai_studio/helpdocs/screenkraft-helpdoc.md`.
+
+## 2026-12-02 — ScreenKraft Feedback: plain-language corrections of a spotlight or a stale highlight
+
+**Scope**: `ai-studio/screenkraft.mdx` ("Change the finished video").
+
+**Why**: Feedback now reads plain sentences and can move a spotlight onto the control the person names or remove a highlight left on a control that is gone. Source of the wording: `studio/dk_ai_studio/helpdocs/screenkraft-helpdoc.md`; the behaviour: `studio/dk_ai_studio/plan_docs/xKraft/ScreenKraft-plan.md` Rule 81; see `studio/dk_ai_studio/changelog.md` 2026-12-02 "ScreenKraft: typed draft feedback understood".
+
+**What changed**:
+- `ai-studio/screenkraft.mdx` — two items added to the list of changes Feedback can make, and the tip says to write the change in your own words.
+
 ## 2026-12-02 — ScreenKraft user guide, and ScreenKraft named on the related pages
 
 **Scope**: `ai-studio/screenkraft.mdx` (new), `images/ai-studio/screenkraft/` (7 images, new), `scripts/gcs-image-manifest.csv`, `docs.json`, `introduction.mdx`, `getting-started/what-content.mdx`, `ai-studio/overview.mdx`, `ai-studio/guidance-video-type.mdx`, `ai-studio/brand-kit.mdx`, `ai-studio/record-upload-best.mdx`, `ai-studio/prompt-a-video-best.mdx`, `account/plans-and-pricing.mdx`.
