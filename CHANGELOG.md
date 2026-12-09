@@ -2,6 +2,15 @@
 
 Datewise log of changes to this docs repo (`docs/mintlify-docs/`). Most recent first. See `CLAUDE.md` for the required entry format. Entries before 2026-11-01 name this file `docs/CHANGELOG.md` and `CLAUDE.md` as `docs/CLAUDE.md`, their location at the time.
 
+## 2026-12-09 — Troubleshooting: sign-in, verification code and password reset limits
+
+**Scope**: `account/troubleshoot.mdx` ("Common Issues").
+
+**Why**: account security work adds limits a user can run into: a reset link that lasts 30 minutes and works once, five tries per emailed code, a cap on codes and reset links per email address and the current password needed to change a password. The page only said to use Forgot Password. Backend: `auth/auth_svc/changelog.md` 2026-12-09 entries (steps 2 and 3); numbers and rules: `studio/dk_ai_studio/plan_docs/dk-sec-plan.md` section 7. **Publish only when these limits are live in prod** (they are on dev).
+
+**What changed**:
+- `account/troubleshoot.mdx` — one new entry under "Common Issues", "Sign-in and Password Limits": five short lines (reset link, sign-out after a reset, tries per code, the "too many requests" message, changing a password). Kept short and free of internal detail (owner). No new page, image or link.
+
 ## 2026-12-03 — ScreenKraft: a recording with no sound is turned down when you choose it
 
 **Scope**: `ai-studio/screenkraft.mdx` ("Before you record").
