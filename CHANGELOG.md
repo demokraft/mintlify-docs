@@ -2,6 +2,15 @@
 
 Datewise log of changes to this docs repo (`docs/mintlify-docs/`). Most recent first. See `CLAUDE.md` for the required entry format. Entries before 2026-11-01 name this file `docs/CHANGELOG.md` and `CLAUDE.md` as `docs/CLAUDE.md`, their location at the time.
 
+## 2026-12-10 — Prompt a Motion Premium: tenth style (Orbit dock)
+
+**Scope**: `ai-studio/pamp.mdx`.
+
+**Why**: Orbit dock, the tenth style, is enabled for prod (studio: `studio/dk_ai_studio/changelog.md` 2026-12-10 entries; record: `studio/dk_ai_studio/plan_docs/pampv3/pampv3-orbit-dock-plan.md`). The page said "nine styles" twice and that every style offers three formats; Orbit dock offers landscape (16:9) only and English, French, German, Spanish and Portuguese only. **Publish only when Orbit dock is live in prod.**
+
+**What changed**:
+- `ai-studio/pamp.mdx` — the two style counts now say ten ("It offers ten styles", "Ten styles are currently available, including the new Orbit dock style"); Orbit dock added to the styles that support only English, French, German, Spanish and Portuguese; "Every style can create videos in three formats" -> "Most styles" (the existing line that a format a style does not support appears greyed out covers Orbit dock). No new page, image or link.
+
 ## 2026-12-09 — Troubleshooting: sign-in, verification code and password reset limits
 
 **Scope**: `account/troubleshoot.mdx` ("Common Issues").
