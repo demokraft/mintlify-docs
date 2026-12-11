@@ -2,6 +2,25 @@
 
 Datewise log of changes to this docs repo (`docs/mintlify-docs/`). Most recent first. See `CLAUDE.md` for the required entry format. Entries before 2026-11-01 name this file `docs/CHANGELOG.md` and `CLAUDE.md` as `docs/CLAUDE.md`, their location at the time.
 
+## 2026-12-11 — Studio project list: Project Type column
+
+**Scope**: `account/plans-and-pricing.mdx` ("What are Studio video projects?").
+
+**Why**: the Studio project list now has a Project Type column named after the Home page tiles (web_seller: `web_seller/changelog.md` 2026-12-11; labels: `web_seller/plan_docs/home-tiles-layout.md` Rule 5). Publish after the feature is deployed to prod.
+
+**What changed**:
+- `account/plans-and-pricing.mdx` — one sentence on the Project Type column and sorting by it, in the answer that already points to the project list.
+
+## 2026-12-11 — Prompt a Motion Premium and ScreenKraft: numbered scenes on the timeline
+
+**Scope**: `ai-studio/pamp.mdx`, `ai-studio/screenkraft.mdx`.
+
+**Why**: the editor timeline now shows a Prompt a Motion Premium video's scenes and a ScreenKraft video's steps as numbered blocks, so Feedback can name a scene or step instead of a time (studio: `studio/dk_ai_studio/changelog.md` 2026-12-11; record: `studio/dk_ai_studio/plan_docs/composition-scene-marks-plan.md`). Publish after the feature is deployed to prod.
+
+**What changed**:
+- `ai-studio/pamp.mdx` — "Refine the draft": a scene-number Feedback example and one sentence on the numbered scene blocks (older videos show them after their next Feedback round).
+- `ai-studio/screenkraft.mdx` — "Change the finished video": one sentence on the Intro / Step / Recap blocks and their step numbers.
+
 ## 2026-12-10 — Prompt a Motion Premium: tenth style (Orbit dock)
 
 **Scope**: `ai-studio/pamp.mdx`.
